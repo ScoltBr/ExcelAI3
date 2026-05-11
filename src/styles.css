@@ -1,0 +1,173 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import "tw-animate-css";
+
+@source "/src";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+}
+
+:root {
+  --radius: 1rem;
+
+  --background: hsl(0, 15%, 8%);
+  --foreground: hsl(0, 5%, 93%);
+
+  --card: rgba(30, 20, 20, 0.85);
+  --card-foreground: hsl(0, 5%, 93%);
+
+  --popover: rgba(35, 25, 25, 0.96);
+  --popover-foreground: hsl(0, 5%, 93%);
+
+  --primary: hsl(0, 75%, 50%);
+  --primary-foreground: hsl(0, 5%, 98%);
+
+  --secondary: hsl(0, 70%, 40%);
+  --secondary-foreground: hsl(0, 5%, 98%);
+
+  --success: hsl(150, 60%, 45%);
+  --success-foreground: hsl(150, 60%, 10%);
+
+  --muted: hsl(0, 10%, 25%);
+  --muted-foreground: hsl(0, 5%, 70%);
+
+  --accent: hsl(0, 10%, 28%);
+  --accent-foreground: hsl(0, 5%, 95%);
+
+  --destructive: hsl(0, 70%, 55%);
+  --destructive-foreground: hsl(0, 5%, 98%);
+
+  --border: rgba(100, 80, 80, 0.4);
+  --input: rgba(100, 80, 80, 0.3);
+  --ring: rgba(220, 38, 38, 0.5);
+
+  --sidebar: rgba(30, 20, 20, 0.96);
+  --sidebar-foreground: hsl(0, 5%, 90%);
+  --sidebar-primary: hsl(0, 75%, 50%);
+  --sidebar-primary-foreground: hsl(0, 5%, 98%);
+  --sidebar-accent: hsl(0, 10%, 28%);
+  --sidebar-accent-foreground: hsl(0, 5%, 95%);
+  --sidebar-border: rgba(100, 80, 80, 0.3);
+  --sidebar-ring: rgba(220, 38, 38, 0.5);
+
+  --chart-1: hsl(0, 75%, 50%);
+  --chart-2: hsl(0, 70%, 40%);
+  --chart-3: hsl(150, 60%, 45%);
+  --chart-4: hsl(15, 60%, 45%);
+  --chart-5: hsl(320, 60%, 50%);
+}
+
+.dark {
+  --background: hsl(0, 15%, 7%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background:
+      radial-gradient(circle at 18% 12%, rgba(200, 50, 50, 0.2), transparent 32%),
+      radial-gradient(circle at 82% 84%, rgba(220, 40, 40, 0.12), transparent 28%),
+      var(--color-background);
+    color: var(--color-foreground);
+    letter-spacing: 0;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: rgba(30, 20, 20, 0.7);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(100, 80, 80, 0.3);
+    box-shadow: 0 20px 60px -32px rgba(220, 38, 38, 0.2);
+  }
+
+  .premium-grid {
+    background-image:
+      linear-gradient(to right,
+        rgba(100, 80, 80, 0.2) 1px,
+        transparent 1px),
+      linear-gradient(to bottom,
+        rgba(100, 80, 80, 0.2) 1px,
+        transparent 1px);
+    background-size: 34px 34px;
+  }
+
+  .signature-glow {
+    position: relative;
+  }
+
+  .signature-glow::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    background: linear-gradient(120deg,
+        rgba(220, 38, 38, 0.8),
+        rgba(180, 30, 30, 0.8),
+        rgba(30, 180, 100, 0.8));
+    filter: blur(20px);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+  }
+
+  .signature-glow:hover::after {
+    opacity: 0.55;
+  }
+}
