@@ -1,45 +1,45 @@
 export const kpis = [
-  { label: "Receita Total", value: "R$ 1,42M", delta: "+18,4%" },
-  { label: "Ticket Médio", value: "R$ 428", delta: "+6,2%" },
-  { label: "Produtos Ativos", value: "184", delta: "+12" },
-  { label: "Anomalias Detectadas", value: "7", delta: "-31%" },
+  { label: "Total de Chamadas", value: "12.450", delta: "+5,4%" },
+  { label: "Tempo Médio (TMA)", value: "04:12", delta: "-2,1%" },
+  { label: "Taxa de Abandono", value: "4,2%", delta: "-1,5%" },
+  { label: "Nível de Serviço", value: "92%", delta: "+3,2%" },
 ];
 
-export const revenueData = [
-  { month: "Jan", revenue: 82000, orders: 340 },
-  { month: "Fev", revenue: 91000, orders: 378 },
-  { month: "Mar", revenue: 104000, orders: 421 },
-  { month: "Abr", revenue: 99000, orders: 397 },
-  { month: "Mai", revenue: 121000, orders: 450 },
-  { month: "Jun", revenue: 134000, orders: 489 },
+export const callVolumeData = [
+  { time: "08:00", calls: 120 },
+  { time: "10:00", calls: 450 },
+  { time: "12:00", calls: 380 },
+  { time: "14:00", calls: 520 },
+  { time: "16:00", calls: 490 },
+  { time: "18:00", calls: 210 },
 ];
 
 export const categoryData = [
-  { name: "Eletrônicos", value: 36 },
-  { name: "Moda", value: 24 },
-  { name: "Casa", value: 20 },
-  { name: "Beleza", value: 12 },
-  { name: "Outros", value: 8 },
+  { name: "Suporte Técnico", value: 45 },
+  { name: "Vendas", value: 25 },
+  { name: "Financeiro", value: 15 },
+  { name: "Cancelamento", value: 10 },
+  { name: "Outros", value: 5 },
 ];
 
 export const uploadsHistory = [
   {
     id: "UPL-901",
-    file: "sales_q2_2026.xlsx",
+    file: "relatorio_ligacoes_q2.xlsx",
     status: "Concluído",
     createdAt: "Hoje, 09:34",
     rows: "48.210",
   },
   {
     id: "UPL-877",
-    file: "faturamento_maio.csv",
+    file: "abandono_maio.csv",
     status: "Concluído",
     createdAt: "Ontem, 16:17",
     rows: "12.948",
   },
   {
     id: "UPL-860",
-    file: "canais_revenda.xls",
+    file: "operadores_performance.xls",
     status: "Processando",
     createdAt: "Ontem, 10:02",
     rows: "9.102",
@@ -49,31 +49,31 @@ export const uploadsHistory = [
 export const generatedDashboards = [
   {
     id: "DASH-55",
-    title: "Visão Executiva de Vendas",
+    title: "Visão Geral de Atendimento",
     updatedAt: "2 min atrás",
     widgets: 12,
-    owner: "Equipe Growth",
+    owner: "Equipe Suporte",
   },
   {
     id: "DASH-48",
-    title: "Performance por Região",
+    title: "Performance de Operadores",
     updatedAt: "Hoje, 08:14",
     widgets: 8,
-    owner: "Comercial",
+    owner: "Qualidade",
   },
   {
     id: "DASH-42",
-    title: "Retenção e Cohorts",
+    title: "Análise de Abandono",
     updatedAt: "Ontem, 19:28",
     widgets: 10,
-    owner: "CS",
+    owner: "Gerência",
   },
 ];
 
 export const aiInsights = [
-  "Receita de Junho acelerou 10,7% versus maio com concentração em 3 SKUs premium.",
-  "Queda de margem em Moda está ligada ao aumento de 19% no custo logístico na região Sul.",
-  "Anomalia detectada no canal Marketplace entre 13h e 16h, potencial erro de integração de frete.",
+  "Pico de abandono detectado entre 14h e 15h. Considere alocar mais 2 operadores.",
+  "O TMA aumentou 15% na fila de Suporte Técnico nas últimas 2 horas.",
+  "Anomalia na fila Financeiro: taxa de resolução no primeiro contato (FCR) caiu 8%.",
 ];
 
 export const faqItems = [

@@ -41,7 +41,7 @@ import {
   BarChart,
   Bar
 } from "recharts";
-import { categoryData, revenueData } from "@/lib/mock-data";
+import { categoryData } from "@/lib/mock-data";
 import { durationToSeconds } from "@/lib/file-parser";
 import * as htmlToImage from "html-to-image";
 import jsPDF from "jspdf";

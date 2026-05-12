@@ -36,13 +36,10 @@ const navItems = [
   { to: "/app", label: "Visão Geral", icon: LayoutDashboard },
   { to: "/app/uploads", label: "Upload de Dados", icon: FileUp },
   { to: "/app/dashboards", label: "Meus Dashboards", icon: BarChart3 },
-  { to: "/app/editor", label: "Editor de BI", icon: Sparkles },
-  { to: "/app/ai-chat", label: "IA Analytics", icon: Brain },
 ];
 
 const secondaryNav = [
   { to: "/app/settings", label: "Configurações", icon: Settings },
-  { to: "/app/admin", label: "Gestão", icon: Shield },
 ];
 
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -59,8 +56,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 <Sparkles className="h-5 w-5" />
               </div>
               <div className="min-w-0 transition-opacity group-data-[collapsible=icon]:opacity-0">
-                <p className="truncate text-sm font-bold tracking-tight text-foreground">InsightFlow</p>
-                <p className="text-[10px] uppercase font-bold tracking-widest text-primary/80">Pro Edition</p>
+                <p className="truncate text-sm font-bold tracking-tight text-foreground">CallCenter</p>
+                <p className="text-[10px] uppercase font-bold tracking-widest text-primary/80">Analytics</p>
               </div>
             </Link>
           </SidebarHeader>

@@ -72,8 +72,8 @@ function UploadsPage() {
   return (
     <div className="space-y-8 pb-10">
       <header>
-        <h1 className="text-3xl font-bold tracking-tight">Importação de Dados</h1>
-        <p className="text-muted-foreground">Alimente seu dashboard com novos conjuntos de dados.</p>
+        <h1 className="text-3xl font-bold tracking-tight">Análise de Relatórios</h1>
+        <p className="text-muted-foreground">Arraste seu relatório do PABX ou Telefonia para gerar o dashboard.</p>
       </header>
 
       <section
@@ -112,17 +112,17 @@ function UploadsPage() {
           {isProcessing ? "Analisando dados..." : "Arraste e solte seu arquivo"}
         </h2>
         <p className="max-w-md text-muted-foreground mb-8">
-          Suportamos .xlsx, .xls e .csv. Nossa IA detectará automaticamente colunas, tipos e sugerirá os melhores gráficos.
+          Aceita relatórios exportados do PABX em Excel ou CSV. As colunas (como Data, Operador, Duração, Fila) serão mapeadas automaticamente.
         </p>
 
-        <div className="flex gap-4">
+        <div className="flex justify-center gap-4">
           <Button
             variant="hero"
             className="rounded-2xl h-12 px-8 font-semibold shadow-lg shadow-primary/20"
             asChild
           >
             <label className="cursor-pointer">
-              Selecionar Arquivo
+              Selecionar Arquivo (Excel/CSV)
               <input
                 type="file"
                 className="hidden"
@@ -130,9 +130,6 @@ function UploadsPage() {
                 onChange={(e) => e.target.files?.[0] && handleFileUpload(e.target.files[0])}
               />
             </label>
-          </Button>
-          <Button variant="glass" className="rounded-2xl h-12 px-6">
-            Conectar Google Sheets
           </Button>
         </div>
 
@@ -428,11 +425,8 @@ function UploadsPage() {
                   ) : (
                     <Sparkles className="h-5 w-5 group-hover:animate-pulse" />
                   )}
-                  {isProcessing ? "Gerando..." : "Gerar Dashboard Inteligente"}
+                  {isProcessing ? "Processando Relatório..." : "Gerar Dashboard de Call Center"}
                 </Button>
-                <p className="mt-4 text-center text-[10px] text-muted-foreground uppercase font-bold tracking-widest">
-                  Processado em segundos por GPT-4o
-                </p>
               </div>
 
               <div className="glass-panel rounded-3xl p-6 bg-card/10 border-dashed border-border/60">
